@@ -1,0 +1,16 @@
+{
+  "name": "Nibir Pharmacy",
+  "tagline": "",
+  "logo": {
+    "src": "/favicon.svg",
+    "alt": "Nibir Pharmacy",
+    "title": null,
+    "width": 32,
+    "height": 32,
+    "loading": "eager"
+  },
+  "email": "",
+  "phone": "",
+  "address": "",
+  "social": []
+}

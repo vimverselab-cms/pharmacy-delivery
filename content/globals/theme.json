@@ -1,0 +1,18 @@
+{
+  "colors": {
+    "primary": "#0E7C86",
+    "primaryContrast": "#FFFFFF",
+    "background": "#FFFFFF",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#F1F5F7",
+    "text": "#12232B",
+    "muted": "#4F636C",
+    "border": "#DDE6E9"
+  },
+  "fonts": {
+    "heading": "'Lora', serif",
+    "body": "'Inter', 'Hind Siliguri', sans-serif"
+  },
+  "radius": "0.625rem",
+  "containerWidth": "72rem"
+}

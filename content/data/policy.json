@@ -1,0 +1,291 @@
+{
+  "link1": {
+    "text": "Skip to content",
+    "href": "#main",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text1": "Nibir Pharmacy",
+  "link2": {
+    "text": "Medicines",
+    "href": "/#medicines",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link3": {
+    "text": "Categories",
+    "href": "/#categories",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link4": {
+    "text": "Offers",
+    "href": "/#offers",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link5": {
+    "text": "How it works",
+    "href": "/#how",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link6": {
+    "text": "Contact",
+    "href": "/#contact",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text2": "0",
+  "link7": {
+    "text": "Send a prescription",
+    "href": "/cart?rx=1",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text3": "Policies",
+  "text4": "How we handle prescriptions, privacy, refunds and delivery. Sample text for the shop owner to review.",
+  "text5": "Privacy",
+  "text6": "Terms",
+  "text7": "Refund and return",
+  "text8": "Delivery",
+  "text9": "Privacy",
+  "text10": "This website has no server that stores your order. The cart, saved details and recently viewed list stay in your own browser. Prescription photos are shown on your screen only, and are gone when you close or reload the page.",
+  "text11": "We receive your details and photos when you press send in WhatsApp. We use them to check, pack and deliver your order.",
+  "text12": "Health information",
+  "text13": "Only the pharmacist and the staff who pack your order may see a prescription. We do not sell it or use it for marketing.",
+  "text14": "Your choices",
+  "text15": "Use “Clear all saved details” in the cart to remove saved patients.",
+  "text16": "Use “Clear this list” on a medicine page to remove viewed items.",
+  "text17": "Ask on WhatsApp to correct or delete what you sent us. We may have to keep some records by law.",
+  "text18": "Terms",
+  "text19": "An order is a request. It is accepted when the pharmacist confirms it on WhatsApp.",
+  "text20": "Prescription medicines",
+  "text21": "Items marked Rx are sold only with a valid prescription that names the patient.",
+  "text22": "The pharmacist can refuse an order, reduce the quantity or ask to speak to the doctor.",
+  "text23": "You must be 18 or older to order.",
+  "text24": "Information on this site",
+  "text25": "Medicine pages give general information. They are not a diagnosis, a dose or a replacement for the leaflet, your doctor or your pharmacist.",
+  "text26": "Prices and stock",
+  "text27": "Prices and stock on the site can be out of date. The pharmacist confirms both before you pay the rider or the order leaves the shop.",
+  "text28": "Refund and return",
+  "text29": "Check the pack while the rider is with you if you can. Tell us within 24 hours and send a photo if something is wrong.",
+  "text30": "We replace or refund",
+  "text31": "A wrong item, strength or quantity.",
+  "text32": "A damaged, opened or out-of-date pack.",
+  "text33": "A paid order that the pharmacist could not approve.",
+  "text34": "We cannot take back",
+  "text35": "Medicines that were correct when delivered, because we cannot know how they were stored.",
+  "text36": "Cold items such as insulin, and opened baby or hygiene products.",
+  "text37": "Devices can come back within 7 days if they are faulty. bKash and Nagad refunds go to the number that paid.",
+  "text38": "Delivery",
+  "text39": "Current charges and the free delivery limit are shown in the cart. The delivery time starts when the pharmacist confirms the order, and is an estimate.",
+  "text40": "Inside Dhaka: usually about an hour during opening hours. Rain and traffic can add time.",
+  "text41": "Outside Dhaka: by courier, usually 2 to 3 days.",
+  "text42": "Pickup: free from the shop, after we message you that it is ready.",
+  "text43": "Cold items",
+  "text44": "Insulin and other cold items go in a cold box and only inside Dhaka. Someone must be at home to receive them.",
+  "text45": "Emergencies",
+  "text46": "We are not an emergency service. Call 999 or go to a hospital.",
+  "text47": "Send your prescription on WhatsApp",
+  "text48": "Search",
+  "text49": "Upload Rx",
+  "text50": "Pharmacist checks",
+  "text51": "Delivery",
+  "link8": {
+    "text": "Open WhatsApp",
+    "href": "https://wa.me/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text52": "A neighbourhood pharmacy in Dhanmondi that also delivers. Every prescription is read by a person before it is packed.",
+  "text53": "Shop",
+  "link9": {
+    "text": "Tablets",
+    "href": "/?cat=tablets#medicines",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link10": {
+    "text": "Syrup",
+    "href": "/?cat=syrup#medicines",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link11": {
+    "text": "Baby care",
+    "href": "/?cat=baby#medicines",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link12": {
+    "text": "Skin",
+    "href": "/?cat=skin#medicines",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link13": {
+    "text": "Offers",
+    "href": "/#offers",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text54": "Health",
+  "link14": {
+    "text": "Diabetes",
+    "href": "/?cat=diabetes#medicines",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link15": {
+    "text": "Heart",
+    "href": "/?cat=heart#medicines",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link16": {
+    "text": "Vitamins",
+    "href": "/?cat=vitamins#medicines",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link17": {
+    "text": "First aid",
+    "href": "/?cat=firstaid#medicines",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text55": "Help",
+  "link18": {
+    "text": "How to order",
+    "href": "/#how",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link19": {
+    "text": "Prescription guide",
+    "href": "/#prescription",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link20": {
+    "text": "Returns",
+    "href": "/policy#refund",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link21": {
+    "text": "Delivery areas",
+    "href": "/#areas",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link22": {
+    "text": "Questions",
+    "href": "/#faq",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link23": {
+    "text": "Privacy",
+    "href": "/policy#privacy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link24": {
+    "text": "Terms",
+    "href": "/policy#terms",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text56": "Contact",
+  "link25": {
+    "text": "Chat on WhatsApp",
+    "href": "https://wa.me/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text57": "General information only, not medical advice. In an emergency call 999.",
+  "text58": "Cash",
+  "text59": "bKash",
+  "text60": "Nagad",
+  "text61": "Drug licence",
+  "text62": "DL-XXXXXXXX",
+  "text63": "Nibir Pharmacy",
+  "link26": {
+    "text": "Medicines",
+    "href": "/#medicines",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link27": {
+    "text": "Categories",
+    "href": "/#categories",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link28": {
+    "text": "Offers",
+    "href": "/#offers",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link29": {
+    "text": "How it works",
+    "href": "/#how",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link30": {
+    "text": "Contact",
+    "href": "/#contact",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link31": {
+    "text": "Send a prescription",
+    "href": "/cart?rx=1",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link32": {
+    "text": "WhatsApp",
+    "href": "https://wa.me/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text64": "Your cart",
+  "text65": "Questions about a medicine?"
+}

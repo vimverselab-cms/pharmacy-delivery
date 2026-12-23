@@ -1,0 +1,31 @@
+{
+  "title": "Medicine details — Nibir Pharmacy",
+  "description": "Strength, pack, price, warnings and prescription rules for one medicine, with a way to ask the pharmacist.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": "https://images.pexels.com/photos/19471013/pexels-photo-19471013.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+  "imageAlt": null,
+  "og": {
+    "title": "Medicine details — Nibir Pharmacy",
+    "description": "Strength, pack, price, warnings and prescription rules for one medicine, with a way to ask the pharmacist.",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": null,
+    "description": null
+  },
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Medicine details — Nibir Pharmacy",
+    "description": "Strength, pack, price, warnings and prescription rules for one medicine, with a way to ask the pharmacist."
+  },
+  "head": [
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\">",
+    "<meta name=\"theme-color\" content=\"#FFFFFF\">"
+  ]
+}

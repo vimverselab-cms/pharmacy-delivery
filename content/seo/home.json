@@ -1,0 +1,41 @@
+{
+  "title": "Nibir Pharmacy — medicine delivery in Dhaka, checked by a pharmacist",
+  "description": "Search medicines by name or generic, add a photo of your prescription and order on WhatsApp. A pharmacist checks before delivery in Dhaka.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": "https://images.pexels.com/photos/19471013/pexels-photo-19471013.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+  "imageAlt": null,
+  "og": {
+    "title": "Nibir Pharmacy — medicine delivery in Dhaka, checked by a pharmacist",
+    "description": "Search medicines by name or generic, add a photo of your prescription and order on WhatsApp. A pharmacist checks before delivery in Dhaka.",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": null,
+    "description": null
+  },
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Pharmacy",
+    "name": "Nibir Pharmacy",
+    "description": "Search medicines by name or generic, add a photo of your prescription and order on WhatsApp. A pharmacist checks before delivery in Dhaka.",
+    "telephone": "+8801817807594",
+    "openingHours": "Mo-Su 09:00-22:00",
+    "areaServed": "Dhaka",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Shop 4, Road 8A, Dhanmondi",
+      "addressLocality": "Dhaka",
+      "postalCode": "1209",
+      "addressCountry": "BD"
+    }
+  },
+  "head": [
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\">",
+    "<meta name=\"theme-color\" content=\"#FFFFFF\">"
+  ]
+}

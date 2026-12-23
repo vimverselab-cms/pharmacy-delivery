@@ -1,0 +1,7 @@
+{
+  "version": 1,
+  "name": "Nibir Pharmacy",
+  "siteUrl": "",
+  "contentDir": "content",
+  "blocksDir": "src/blocks"
+}

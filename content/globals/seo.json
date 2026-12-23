@@ -1,0 +1,10 @@
+{
+  "siteName": "Nibir Pharmacy",
+  "titleTemplate": "%s · Nibir Pharmacy",
+  "defaultImage": "/og-default.png",
+  "defaultImageAlt": "Nibir Pharmacy",
+  "locale": "en_US",
+  "twitterSite": null,
+  "head": [],
+  "schema": null
+}
